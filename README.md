@@ -1,3 +1,4 @@
+
 # Quick Notes – Full Stack Notes Application
 
 A simple full-stack Notes Application built as part of the Workora Full Stack Development Internship Task 1.
